@@ -1,40 +1,40 @@
 [
   {
-    "source": "Indeed",
-    "run_id": "b1E7dSc0Ii8QzKaSW",
-    "cap_usd": 0.482179,
-    "build": "0.0.132",
+    "source": "LinkedIn",
+    "run_id": "lHCJaejlyhY8Oou2X",
+    "cap_usd": 0.485015,
+    "build": "1.7.31",
     "status": "SUCCEEDED",
-    "reservation_id": "e8a2a92593fc4ac89acf4eaef207b303",
-    "actual_charge_usd": 0.445,
-    "charge_snapshot_at": "2026-12-07T14:13:03.173965+00:00",
+    "reservation_id": "1afee8bb077d4ef9aca6111085d15303",
+    "actual_charge_usd": 0.29505,
+    "charge_snapshot_at": "2026-12-08T14:11:54.126836+00:00",
     "charged_event_counts": {
-      "result": 89
+      "apify-default-dataset-item": 295,
+      "apify-actor-start": 1
     }
   },
   {
-    "source": "LinkedIn",
-    "run_id": "e7fUlAr5oeS1U3Mqi",
-    "cap_usd": 0.482179,
-    "build": "1.7.31",
+    "source": "Indeed",
+    "run_id": "1Ki5yu44UhmlA7Ei0",
+    "cap_usd": 0.485015,
+    "build": "0.0.132",
     "status": "SUCCEEDED",
-    "reservation_id": "966c846205224c049ae00be0a16fa20e",
-    "actual_charge_usd": 0.29705,
-    "charge_snapshot_at": "2026-12-07T14:13:25.313787+00:00",
+    "reservation_id": "02122584cdcd48e5916270504fbf25a9",
+    "actual_charge_usd": 0.455,
+    "charge_snapshot_at": "2026-12-08T14:14:30.042363+00:00",
     "charged_event_counts": {
-      "apify-default-dataset-item": 297,
-      "apify-actor-start": 1
+      "result": 91
     }
   },
   {
     "source": "Employer ATS discovery",
-    "run_id": "oLba8vJXAMgSdsgYV",
-    "cap_usd": 0.482179,
+    "run_id": "OL4WHwzCTfOocyBKH",
+    "cap_usd": 0.485015,
     "build": "0.0.79",
     "status": "SUCCEEDED",
-    "reservation_id": "e131f72b575842cd903cd412511c4ee8",
+    "reservation_id": "f1b111f619c7454da2e9c8b4dec7c2ab",
     "actual_charge_usd": 0.0001,
-    "charge_snapshot_at": "2026-12-07T14:09:39.573969+00:00",
+    "charge_snapshot_at": "2026-12-08T14:08:00.878120+00:00",
     "charged_event_counts": {
       "apify-default-dataset-item": 0,
       "apify-actor-start": 1
@@ -42,13 +42,13 @@
   },
   {
     "source": "Glassdoor",
-    "run_id": "adTMBfZcCorFd7UD6",
-    "cap_usd": 0.02009,
+    "run_id": "WHV2Nd2LFqYyuuICl",
+    "cap_usd": 0.020208,
     "build": "0.0.12",
     "status": "SUCCEEDED",
-    "reservation_id": "e0d20ba5e06e4aaeac5c183ff737128b",
+    "reservation_id": "0bf95d0802044df0965a8f6a0e3a7905",
     "actual_charge_usd": 0.0009,
-    "charge_snapshot_at": "2026-12-07T14:09:47.084399+00:00",
+    "charge_snapshot_at": "2026-12-08T14:08:08.505357+00:00",
     "charged_event_counts": {
       "apify-default-dataset-item": 0,
       "apify-actor-start": 1
@@ -56,13 +56,13 @@
   },
   {
     "source": "Glassdoor",
-    "run_id": "RCEDdsVDPsGWa6tiN",
-    "cap_usd": 0.02009,
+    "run_id": "Ge7RruZcQjzTgPeSG",
+    "cap_usd": 0.020208,
     "build": "0.0.12",
     "status": "SUCCEEDED",
-    "reservation_id": "eaf933f4687245d7bdce4c67402b5698",
+    "reservation_id": "2055ef9db90d4cbe8ddbe92c0f8c8af1",
     "actual_charge_usd": 0.0009,
-    "charge_snapshot_at": "2026-12-07T14:09:54.518544+00:00",
+    "charge_snapshot_at": "2026-12-08T14:08:16.015262+00:00",
     "charged_event_counts": {
       "apify-default-dataset-item": 0,
       "apify-actor-start": 1
@@ -70,13 +70,13 @@
   },
   {
     "source": "Glassdoor",
-    "run_id": "yyend2tXF6oTnJm2X",
-    "cap_usd": 0.02009,
+    "run_id": "un69So7thKcN1MDYf",
+    "cap_usd": 0.020208,
     "build": "0.0.12",
     "status": "SUCCEEDED",
-    "reservation_id": "e7c5a641354e49c4afd89eb8387e1ac4",
+    "reservation_id": "66a19ea026944b08aef712feaf3d9761",
     "actual_charge_usd": 0.0009,
-    "charge_snapshot_at": "2026-12-07T14:10:16.724682+00:00",
+    "charge_snapshot_at": "2026-12-08T14:08:23.531362+00:00",
     "charged_event_counts": {
       "apify-default-dataset-item": 0,
       "apify-actor-start": 1
@@ -84,41 +84,41 @@
   },
   {
     "source": "Wellfound",
-    "run_id": "JAFAziJt1QkLb36UI",
-    "cap_usd": 0.15068,
+    "run_id": "pQHsFZMDgaBDLopex",
+    "cap_usd": 0.151567,
     "build": "0.1.8",
     "status": "SUCCEEDED",
-    "reservation_id": "9f414df45a7742f5bd9716b7738bb655",
-    "actual_charge_usd": 0.0732812,
-    "charge_snapshot_at": "2026-12-07T14:11:09.961335+00:00",
+    "reservation_id": "47b33a6b175c4aad9590d15c5e01c55f",
+    "actual_charge_usd": 0.0772205,
+    "charge_snapshot_at": "2026-12-08T14:10:19.075445+00:00",
     "charged_event_counts": {
       "start": 1,
-      "item": 52
+      "item": 79
     }
   },
   {
     "source": "Built In",
-    "run_id": "WoFZizuawSteJHKCo",
-    "cap_usd": 0.120544,
+    "run_id": "zinR8RLnQDZY2chB3",
+    "cap_usd": 0.121253,
     "build": "1.0.9",
-    "status": "SUCCEEDED",
-    "reservation_id": "c392d6079f8f43cfb9eaa25d183bda7f",
-    "actual_charge_usd": 0.11989,
-    "charge_snapshot_at": "2026-12-07T14:17:21.372882+00:00",
+    "status": "TIMED-OUT",
+    "reservation_id": "f84e766916364b68bf6ef1c4c0b31f1e",
+    "actual_charge_usd": 0.12096,
+    "charge_snapshot_at": "2026-12-08T14:18:24.337712+00:00",
     "charged_event_counts": {
       "apify-actor-start": 1,
-      "apify-default-dataset-item": 112
+      "apify-default-dataset-item": 113
     }
   },
   {
     "source": "Staffing firm career feeds",
-    "run_id": "1eiVWlYcEHDn229EE",
-    "cap_usd": 0.361634,
+    "run_id": "5VngffKDPf6542on3",
+    "cap_usd": 0.363761,
     "build": "0.0.79",
     "status": "SUCCEEDED",
-    "reservation_id": "ef42cbb59d104100bc0814f2a6cf69df",
+    "reservation_id": "68c60e78fc2247e3835d10232f5b0b4f",
     "actual_charge_usd": 0.0001,
-    "charge_snapshot_at": "2026-12-07T14:13:10.496675+00:00",
+    "charge_snapshot_at": "2026-12-08T14:12:02.773386+00:00",
     "charged_event_counts": {
       "apify-default-dataset-item": 0,
       "apify-actor-start": 1
@@ -126,13 +126,13 @@
   },
   {
     "source": "JobServe US",
-    "run_id": "gMck1O1j1GYPTeR5O",
-    "cap_usd": 0.210953,
+    "run_id": "pORfOb8S5flWwRtB2",
+    "cap_usd": 0.212194,
     "build": "1.0.5",
     "status": "SUCCEEDED",
-    "reservation_id": "c8f4afc4691c4a1a9385af5529dc04c1",
+    "reservation_id": "8f0fc549d79846b588842f73ab1f7ba2",
     "actual_charge_usd": 0.2102,
-    "charge_snapshot_at": "2026-12-07T14:14:38.597321+00:00",
+    "charge_snapshot_at": "2026-12-08T14:13:37.389857+00:00",
     "charged_event_counts": {
       "apify-default-dataset-item": 72,
       "apify-actor-start": 1
